@@ -46,4 +46,4 @@ The repository is organised into modular directories that mirror the main analyt
 
 ### Citation
 When using this repository in academic work, please cite:
-*Sarmiento Cabello S, Rico Y, Curbelo L et al. (submitted). Do alpine endemics share drivers of connectivity? Insights from a multi-species landscape genetic analysis from the Canary Islands*
+*Sarmiento-Cabello, S., Y. Rico, L. Curbelo, P. A. Sosa, and P. Rodríguez-Rodríguez. 2026. “ Do Co-Occurring Species Share Common Drivers of Connectivity? Insights From a Multi-Species Landscape Genetic Analysis of Alpine Ecosystems.” Molecular Ecology 35, no. 22: e70677. https://doi.org/10.1111/mec.70677.*
