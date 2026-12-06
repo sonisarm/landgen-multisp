@@ -1,6 +1,5 @@
 ## Code for publication "*Do co-occurring species share common drivers of connectivity? Insights from a multi-species landscape genetic analysis of alpine ecosystems*" 
-This repository provides the code and analytical workflow for a multi-species landscape genetics study of eight high-mountain endemic plant species from Teide and Caldera de Taburiente National Parks, Canary Islands. The study corresponds to the third chapter of Sonia Sarmiento’s PhD thesis and is part of GENCLIMA project, which aims to evaluate functional connectivity among high-mountain and laurel forest species in the Canary Islands.
-
+This repository provides the code and analytical workflow for a multi-species landscape genetics study of eight high-mountain endemic plant species from Teide and Caldera de Taburiente National Parks, Canary Islands. The study corresponds to the third chapter of Sonia Sarmiento’s PhD thesis and is part of GENCLIMA project, which aims to evaluate functional connectivity among high-mountain and laurel forest species in the Canary Islands. This study corresponds to the third chapter of Sonia Sarmiento’s PhD thesis.
 
 The study aims to: (*i*) characterise environmental niches and habitat suitability, (*ii*) compare fine-scale spatial genetic structure between short- and long-distance seed dispersers, (*iii*) evaluate how topography, wind and climate shape genetic differentiation, and (*iv*) identify landscape connectivity corridors relevant for territorial planning. 
 
